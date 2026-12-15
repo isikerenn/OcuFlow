@@ -1,6 +1,6 @@
-<p align="center"><img src="icon.svg" width="96" alt="Eye Studio icon"></p>
+<p align="center"><img src="icon.svg" width="96" alt="OcuFlow icon"></p>
 
-<h1 align="center">👁️ Eye Studio (Göz Atölyesi)</h1>
+<h1 align="center">👁️ OcuFlow</h1>
 
 <p align="center">
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white">

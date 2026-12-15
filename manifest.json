@@ -1,6 +1,6 @@
 {
-  "name": "Göz Atölyesi – Hızlı Okuma Göz Egzersizleri",
-  "short_name": "Göz Atölyesi",
+  "name": "OcuFlow – Hızlı Okuma Göz Egzersizleri",
+  "short_name": "OcuFlow",
   "description": "Hızlı okuma için göz egzersizleri",
   "lang": "tr",
   "start_url": "./",
