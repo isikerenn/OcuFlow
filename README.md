@@ -35,7 +35,7 @@ The exercises area shows Tracking line as a wide card on top and the other four 
 | | Exercise | What it does |
 |---|---|---|
 | <img src="screenshots/04-tracking-line.png" width="180" alt="Tracking line"> | **Tracking line** | Follow the light with your eyes only. Horizontal, vertical, infinity and circle patterns with a 1–10 speed setting. Builds smooth line tracking. |
-| <img src="screenshots/05-line-jumps.png" width="180" alt="Line jumps"> | **Line jumps** | The light jumps between the start and end of a line (zigzag or random). Speeds up your eye jumps (saccades) while reading. |
+| <img src="screenshots/05-line-jumps.png" width="180" alt="Line jumps"> | **Line jumps** | The light jumps between the start and end of a line, or between the top and bottom of a column (line zigzag, vertical zigzag or random). Speeds up your eye jumps (saccades) while reading. |
 | <img src="screenshots/06-peripheral-vision.png" width="180" alt="Peripheral vision"> | **Peripheral vision** | Keep your eyes on the center and find the numbers in order, starting from 1 (Schulte table). Comes in 3×3, 4×4 and 5×5, with a separate best time for each size. |
 | <img src="screenshots/07-word-flash.png" width="180" alt="Word flash reading"> | **Word flash reading** | Words flow at a single point. Read one, two or three words at a time at 150–900 words per minute. You can paste your own text. |
 | <img src="screenshots/08-expanding-focus.png" width="180" alt="Expanding focus"> | **Expanding focus** | Look at the center dot and try to see letters, numbers or mixed characters as they expand to the left and right at the same time. |
