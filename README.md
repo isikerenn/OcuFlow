@@ -13,7 +13,7 @@
 A modern, mobile-first (Android-friendly) web app with eye exercises for speed reading.
 The whole app is a single `index.html` file: no installation, build step or server required.
 
-> **Live demo:** [isikerenn.github.io/Goz-Atolyesi](https://isikerenn.github.io/Goz-Atolyesi/)
+> **Live demo:** [isikerenn.github.io/OcuFlow](https://isikerenn.github.io/OcuFlow/)
 
 ![Overview](screenshots/00-overview.png)
 
@@ -56,7 +56,7 @@ The exercises area shows Tracking line as a wide card on top and the other four 
 **On a computer:** open `index.html` in your browser.
 
 **On Android:**
-1. Open the [live demo](https://isikerenn.github.io/Goz-Atolyesi/) in Chrome.
+1. Open the [live demo](https://isikerenn.github.io/OcuFlow/) in Chrome.
 2. Choose **Add to Home screen** from the menu. The app then opens from its own icon, full screen.
 
 **To publish your own copy with GitHub Pages:** in the repository go to *Settings → Pages* and select the `main` branch and the `/ (root)` folder.
@@ -77,7 +77,7 @@ daily practice times, the selected goal, total time, practice days, peripheral v
 - `manifest.json` for installing to the Android home screen
 
 ```
-goz-atolyesi/
+OcuFlow/
 ├── index.html        # the entire app
 ├── manifest.json     # Android "Add to Home screen" settings
 ├── icon.svg          # app icon
